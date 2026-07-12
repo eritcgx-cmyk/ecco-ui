@@ -1,0 +1,8 @@
+# Ignore development files in public distribution
+ecco_dock_ui.lua
+build.js
+obfuscate.js
+src/
+.vscode/
+.idea/
+.DS_Store
