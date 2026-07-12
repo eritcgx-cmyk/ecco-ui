@@ -1,0 +1,16 @@
+# Git ignore — don't commit dev/scratch files
+obfuscate.js
+*.bak
+*.tmp
+node_modules/
+bootstrap_luna.lua
+decrypted_*.lua
+diagnostic_*.lua
+ecco_table*.lua
+ecco_ui.lua
+ecco_ui_obfuscated.lua
+luna_ui.lua
+mm2_cheat.lua
+recovered.lua
+test_*.lua
+patch_ecco.*
