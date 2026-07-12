@@ -11,14 +11,11 @@
 
 Ecco UI is packaged as a professional GitHub repository suitable for direct integration with Roblox executors and Studio.
 
-### Method 1: Loadstring Bootstrap (Recommended for Executors)
+### Loadstring Bootstrap (Recommended for Executors)
 Add this **one line** to the top of your script to load Ecco UI dynamically from GitHub:
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/ecco-ui/main/loader.lua"))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua"))()
 ```
-
-### Method 2: Single-File Distribution (Offline/Local)
-Copy the unified unobfuscated [ecco_dock_ui.lua](ecco_dock_ui.lua) directly into your script environment.
 
 ---
 
@@ -27,7 +24,7 @@ Copy the unified unobfuscated [ecco_dock_ui.lua](ecco_dock_ui.lua) directly into
 Here is a minimal guide to launching a window and creating a simple interaction tab:
 
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/ecco-ui/main/loader.lua"))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua"))()
 
 local Window = Ecco:CreateWindow({
     Name            = "Quick Start",
@@ -132,18 +129,7 @@ All modifications to reserved layouts or parent frames are blocked:
 
 Here is the premium glassmorphic interface layout:
 
-```
-+--------------------------------------------+
-|  Ecco Showcase                             |
-+--------------------------------------------+
-|                                            |
-|   [ Home Showcase / Exploits Panels ]      |
-|                                            |
-|                                            |
-+--------------------------------------------+
-|         [ 🏠 ]  [ 🏃 ]  [ ⚙️ ]  [ 📄 ]       |
-+--------------------------------------------+
-```
+![Ecco UI Showcase](assets/showcase.png)
 
 ---
 
