@@ -1,0 +1,16 @@
+{
+  "setting_theme": "Dark",
+  "setting_accent": [0.3098, 0.549, 1],
+  "setting_scale": 1.0,
+  "setting_anims": true,
+  "setting_blur": true,
+  "setting_hidekey": "RightControl",
+  "move_walkspeed": 16.0,
+  "move_jumppower": 50.0,
+  "move_gravity": 196.2,
+  "move_fov": 70.0,
+  "move_sprint": false,
+  "move_infjump": false,
+  "move_fly": false,
+  "move_noclip": false
+}

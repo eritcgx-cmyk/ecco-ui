@@ -1,0 +1,13 @@
+{
+  "Background": [242, 243, 247],
+  "Surface": [255, 255, 255],
+  "SurfaceLight": [233, 234, 240],
+  "SurfaceLighter": [222, 223, 230],
+  "Text": [24, 24, 28],
+  "SubText": [105, 105, 115],
+  "Stroke": [214, 215, 222],
+  "Success": [46, 160, 90],
+  "Warning": [217, 130, 8],
+  "Error": [214, 48, 48],
+  "ShadowTransparency": 0.75
+}
