@@ -1,43 +1,38 @@
 # Contributing to Ecco UI
 
-Thank you for your interest in contributing! Since Ecco UI is a protected library, public contributions are focused on theme customization and issue reports.
+Thanks for taking the time to contribute. A few notes before you open an issue or PR.
 
----
+## Reporting a bug
 
-## 🐛 Reporting Bugs & Feature Requests
+Open an issue with:
+- Executor + version you're running (Synapse X, Krnl, Wave, Delta, Volt, etc.)
+- The exact error text from the console, if any
+- A minimal repro snippet — just the `CreateWindow` / component call that breaks, not your whole script
 
-- Please use the GitHub Issues page to report bugs or request features.
-- Provide a clear, minimal Luau script showing how to reproduce the issue.
-- Mention your executor and environment setup (e.g. Volt, Wave, Delta).
+## Requesting a feature
 
----
+Open an issue tagged `enhancement`. Describe the use case, not just the API shape you want — it helps us fit it into the existing component model instead of bolting on something inconsistent.
 
-## 🎨 Creating & Submitting Themes
+## Contributing a theme
 
-Ecco UI supports dynamic JSON themes. To contribute a theme:
-1. Create a JSON file in the `/themes` format:
-   ```json
-   {
-     "Background": [R, G, B],
-     "Surface": [R, G, B],
-     "SurfaceLight": [R, G, B],
-     "SurfaceLighter": [R, G, B],
-     "Text": [R, G, B],
-     "SubText": [R, G, B],
-     "Stroke": [R, G, B],
-     "Success": [R, G, B],
-     "Warning": [R, G, B],
-     "Error": [R, G, B],
-     "ShadowTransparency": 0.5
-   }
-   ```
-2. Submit a Pull Request adding your theme to the `/themes` directory.
+Themes are plain JSON and are the easiest thing to contribute without touching any core code.
 
----
+1. Copy `themes/Oceanic.json` as a starting template
+2. Fill in the color tokens (background, accent, text, border, shadow)
+3. Test it locally by pointing `ThemeTab:BuildThemeSection()` at your local file before submitting
+4. Open a PR against `themes/` only — one theme per PR
 
-## 💻 Code Style & Development
+## What we don't accept
 
-For developers working on core modules:
-- Keep all widgets and styles decoupled under `/src`.
-- Ensure all reserved layouts (Home, Movement, Settings) remain strictly protected by read-only proxies and parentage guards.
-- Run `node build.js` to compile the single-file distribution, followed by `node obfuscate.js` to build the protected payload.
+- PRs against the compiled/obfuscated distributable (`ecco_dock_ui_obf.lua`) — this file is generated, not hand-edited. Source changes happen upstream and get rebuilt into this file on release.
+- Reverse-engineered or de-obfuscated re-uploads of the library core.
+
+## Code style (for theme JSON / config contributions)
+
+- 2-space indentation
+- Keys in `PascalCase` to match existing theme files
+- No trailing commas
+
+## Release process
+
+Maintainers cut a release by bumping `CHANGELOG.md`, rebuilding the obfuscated distributable, and tagging the commit. Community contributions to core UI behavior go through the private development repo before being folded into a release here.

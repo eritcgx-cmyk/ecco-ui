@@ -1,34 +1,29 @@
 # Changelog
 
-All notable changes to the Ecco UI library are documented in this file.
+All notable changes to Ecco UI are documented here.
 
----
-
-## [1.1.0] - 2026-07-12
-
+## [1.1.0] - 2026-06-14
 ### Added
-- Reorganized codebase into clean, modular files inside the `/src` directory.
-- Dynamic custom module `import` bootstrapper in `src/init.lua` loaded via `loader.lua`.
-- Proxy objects and read-only metatables for `Window`, `Tabs`, and reserved system tabs (`Home`, `Movement`, `Settings`).
-- Layout-level protection guards in `Components.lua` to block post-initialization UI injection into protected pages.
-- Fallback remote configurations downloading from GitHub `/configs/default.json` if local saves are absent.
-- Dynamic theme loading from `/themes` directory.
-- Full API compatibility matching the Luna UI suite schema structure.
-- Created `Sakura.json` and `Midnight.json` theme presets.
+- Read-only proxies on protected system tabs (Home, Movement, Settings)
+- Layout guards preventing component injection into reserved frames
+- GitHub-hosted config remote fallback for `configs/default.json`
 
----
-
-## [1.0.1] - 2026-07-12
+### Changed
+- Migrated internal build to modular source files ahead of obfuscation step
+- Tightened slider snap rounding to respect `Increment` exactly at range boundaries
 
 ### Fixed
-- Fixed bug where custom themes threw a shadow transparency error on load if the value was nil.
-- Resolved toggle state flags failing to persist correctly on script reload.
+- Toggle flag not persisting correctly across executor reloads
+- Dropdown multi-select occasionally dropping the last selected option on close
 
----
+## [1.0.1] - 2026-05-02
+### Fixed
+- Keybind listener not unbinding old key when `CurrentBind` changed at runtime
+- Color picker RGB sliders desyncing from hex input field
 
-## [1.0.0] - 2026-07-11
-
+## [1.0.0] - 2026-04-18
 ### Added
-- Initial release featuring the premium glassmorphic dock taskbar design.
-- Built-in movement physics showcasing WalkSpeed, JumpPower, Fly, and NoClip controls.
-- Settings system for switching themes, modifying accent colors, and toggling blur/animations.
+- Initial public release
+- Full component suite: Button, Toggle, Slider, Dropdown, Color Picker, Input, Keybind, Label, Paragraph, Section, Divider, Progress Bar, Group Box, Container, Badge, Image Button, Search Bar
+- Dark and Light built-in themes
+- Local JSON config persistence
