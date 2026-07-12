@@ -1,7 +1,7 @@
 -- ==============================================================
 --             Ecco UI - Public API Template Example
 -- ==============================================================
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua"))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 
 local Window = Ecco:CreateWindow({
 	Name = "Ecco Example Window", -- The Title Of Your Window

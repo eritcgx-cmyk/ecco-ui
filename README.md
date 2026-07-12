@@ -18,13 +18,13 @@ or anywhere else.
 Add this **one line** to the top of your script:
 
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua"))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 ```
 
 ### Full Usage Example
 
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua"))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 
 local Window = Ecco:CreateWindow({
     Name            = "My Hub",
