@@ -81,7 +81,7 @@ Tab:CreateSlider({
 }, "WalkSpeed")
 ```
 
-See [`example_usage.lua`](example_usage.lua) for the full documented API reference.
+See [`examples/public_api_template.lua`](examples/public_api_template.lua) for a minimal starter template, or [`API.md`](API.md) for the full documented API reference.
 
 ---
 
@@ -93,7 +93,7 @@ See [`example_usage.lua`](example_usage.lua) for the full documented API referen
 | Toggle | `Tab:CreateToggle({ Name, CurrentValue, Callback }, flag)` |
 | Slider | `Tab:CreateSlider({ Name, Range, Increment, CurrentValue, Callback }, flag)` |
 | Dropdown | `Tab:CreateDropdown({ Name, Options, CurrentOption, MultipleOptions, Callback }, flag)` |
-| Color Picker | `Tab:CreateColorPicker({ Name, Color, Flag, Callback }, flag)` |
+| Color Picker | `Tab:CreateColorPicker({ Name, Color, Callback }, flag)` |
 | Input / TextBox | `Tab:CreateInput({ Name, PlaceholderText, CurrentValue, Callback }, flag)` |
 | Keybind | `Tab:CreateBind({ Name, CurrentBind, Callback, OnChangedCallback }, flag)` |
 | Label | `Tab:CreateLabel({ Text, Style })` — Style: 1=Default, 2=Info, 3=Warning |
@@ -156,27 +156,15 @@ Configurable from the built-in Settings tab.
 
 ---
 
-## 🗂️ Files
+## 🗂️ Files in This Repo
 
 | File | Purpose |
 |------|---------|
-| `ecco_dock_ui.lua` | Raw unobfuscated source |
-| `ecco_dock_ui_obf.lua` | **Encrypted distributable** (use this in your loadstring) |
-| `loader.lua` | One-line loadstring snippet |
-| `example_usage.lua` | Full documented API usage template |
-| `obfuscate.js` | Build tool — re-run to re-encrypt source |
-
----
-
-## 🔧 Rebuilding the Obfuscated File
-
-If you update `ecco_dock_ui.lua`, re-run the obfuscator:
-
-```bash
-node obfuscate.js
-```
-
-Then push `ecco_dock_ui_obf.lua` to GitHub.
+| `loader.lua` | One-line loadstring bootstrap — use this URL in your script |
+| `API.md` | Full API reference documentation |
+| `examples/public_api_template.lua` | Minimal starter boilerplate |
+| `themes/` | Bundled theme presets |
+| `configs/` | Example config profile JSON files |
 
 ---
 
