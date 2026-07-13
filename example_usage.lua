@@ -1,8 +1,7 @@
 -- ==============================================================
 --             ECCO UI - Public API Usage Template
---   Replace YOUR_USERNAME in the URL with your GitHub username
 -- ==============================================================
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/ecco-ui/main/ecco_dock_ui_obf.lua", true))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 
 -- ---- Window ------------------------------------------------------------------
 local Window = Ecco:CreateWindow({

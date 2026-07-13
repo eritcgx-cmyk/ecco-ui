@@ -2,8 +2,12 @@
 
 > A premium glassmorphic Roblox UI library — dock-style taskbar, smooth animations, full component suite.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
+
+<p align="center">
+  <img src="ecco_showcase.png" alt="Ecco UI Showcase" width="500"/>
+</p>
 
 ---
 
@@ -12,17 +16,15 @@
 Add this **one line** at the top of your script to load Ecco UI:
 
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/ecco-ui/main/ecco_dock_ui_obf.lua", true))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 ```
-
-> **Replace `YOUR_USERNAME`** with your actual GitHub username.
 
 ---
 
 ## 📖 Full Usage Example
 
 ```lua
-local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/ecco-ui/main/ecco_dock_ui_obf.lua", true))()
+local Ecco = loadstring(game:HttpGet("https://raw.githubusercontent.com/eritcgx-cmyk/ecco-ui/main/loader.lua", true))()
 
 local Window = Ecco:CreateWindow({
     Name            = "My Hub",
