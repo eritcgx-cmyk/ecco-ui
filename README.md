@@ -58,8 +58,7 @@ See [`API.md`](./API.md) for the full method reference.
 
 | File | Purpose |
 |---|---|
-| `ecco_dock_ui_obf.lua` | Compiled distributable — loaded via `loader.lua`. This is the only script artifact in this repo. |
-| `loader.lua` | One-line bootstrap used in the quick-start snippet above. |
+| `loader.lua` | One-line bootstrap loader. Fetches the compiled distributable from our secure build distribution network. |
 | `API.md` | Full public API reference (signatures only — no implementation). |
 | `CONTRIBUTING.md` | How to report bugs, request features, or contribute a theme. |
 | `CHANGELOG.md` | Version history. |
